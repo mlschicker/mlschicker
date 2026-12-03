@@ -6,9 +6,11 @@ Berlin, Germany &nbsp;|&nbsp; [ml.schicker@outlook.com](mailto:ml.schicker@outlo
 
 ## What I'm Working On
 
-- **Research Scientist Intern** at [IBM Research Zürich](https://research.ibm.com/labs/zurich) *(June 2026 - present)*
+- **PhD Researcher** at [Zuse Institute Berlin](https://www.zib.de/) *(September 2026 – present)*
 
-- **Student Research Assistant** at [Zuse Institute Berlin](https://www.zib.de/) *(March 2024 – present)*
+- **Research Scientist Intern** at [IBM Research Zürich](https://research.ibm.com/labs/zurich) *(June 2026 - August 2026)*
+
+- **Student Research Assistant** at [Zuse Institute Berlin](https://www.zib.de/) *(March 2024 – August 2026)*
   - Key contributor to the [*Quantum Optimization Benchmarking Library – The Intractable Decathlon*](https://arxiv.org/abs/2504.03832) project
   - Implementing and analyzing classical baselines for optimization algorithm benchmarking
   - Collaborating with IBM and international research partners
